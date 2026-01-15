@@ -145,6 +145,8 @@ app.post('/api/risk-rules', async (req, res) => {
             'INSERT INTO risk_rules (rule_id, condition, action, priority, is_active) VALUES ($1, $2, $3, $4, $5)',
             [rule_id, condition, action, priority, is_active]
         );
+        console.log('Rule added. Triggering rule engine...');
+        await runRuleEngine();
         res.json({ success: true });
     } catch (err) {
         console.error(err);
@@ -161,6 +163,22 @@ app.put('/api/risk-rules/:id', async (req, res) => {
             'UPDATE risk_rules SET condition = $1, action = $2, priority = $3, is_active = $4 WHERE rule_id = $5',
             [condition, action, priority, is_active, id]
         );
+        console.log('Rule updated. Triggering rule engine...');
+        await runRuleEngine();
+        res.json({ success: true });
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// Delete risk rule
+app.delete('/api/risk-rules/:id', async (req, res) => {
+    try {
+        const { id } = req.params;
+        await query('DELETE FROM risk_rules WHERE rule_id = $1', [id]);
+        console.log('Rule deleted. Triggering rule engine...');
+        await runRuleEngine();
         res.json({ success: true });
     } catch (err) {
         console.error(err);

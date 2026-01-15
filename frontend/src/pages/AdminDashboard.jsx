@@ -137,6 +137,9 @@ const AdminDashboard = () => {
                         </div>
                     </div>
                     <div className="flex items-center gap-4">
+                        <Link to="/rules" className="bg-white/20 text-white px-4 py-2 rounded font-bold text-sm hover:bg-white/30 transition-colors shadow-sm flex items-center gap-2">
+                            <Shield size={16} /> Manage Rules
+                        </Link>
                         <Link to="/simulator" target="_blank" rel="noopener noreferrer" className="bg-[#ffc900] text-[#2855ac] px-4 py-2 rounded font-bold text-sm hover:bg-yellow-400 transition-colors shadow-sm">
                             Go to Simulator
                         </Link>
