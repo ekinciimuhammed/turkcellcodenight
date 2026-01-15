@@ -1,7 +1,7 @@
 import os
 import subprocess
 
-REPO_URL = "github.com/ekinciimuhammed/Turkcell_Codenight"
+REPO_URL = "https://github.com/ekinciimuhammed/Turkcell_Codenight"
 
 def run(cmd):
     print(f"[RUN] {cmd}")
