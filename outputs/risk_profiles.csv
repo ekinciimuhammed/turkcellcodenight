@@ -1,0 +1,6 @@
+user_id,risk_score,risk_level,signals
+U4,80,HIGH,chargeback
+U3,70,MEDIUM,unknown_risk
+U1,90,HIGH,unknown_risk|high_amount_payment
+U5,70,MEDIUM,unknown_risk
+U2,70,MEDIUM,unknown_risk|giftcard_burst|high_amount_payment

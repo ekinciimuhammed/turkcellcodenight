@@ -1,0 +1,7 @@
+action_id,case_id,action_type,actor,note,timestamp
+CA-4001,FC-3001,OPEN_FRAUD_CASE,SYSTEM,"Automatically triggered by rules: RR-04",2024-03-12T07:56:00.000Z
+CA-4002,FC-3002,PAYMENT_REVIEW,SYSTEM,"Automatically triggered by rules: RR-SIM-M",2026-01-15T00:29:39.094Z
+CA-4003,FC-3003,FORCE_2FA,SYSTEM,"Automatically triggered by rules: RR-SIM-H|RR-02",2026-01-15T00:37:45.317Z
+CA-4004,FC-3003,BIP_NOTIFY,SYSTEM,"User notified to verify activity",2026-01-15T00:38:45.317Z
+CA-4005,FC-3004,PAYMENT_REVIEW,SYSTEM,"Automatically triggered by rules: RR-SIM-M",2026-01-15T00:38:12.178Z
+CA-4006,FC-3005,PAYMENT_REVIEW,SYSTEM,"Automatically triggered by rules: RR-SIM-M|RR-03|RR-02",2026-01-15T00:54:48.310Z
